@@ -1,0 +1,4 @@
+- 2026-11-19 01:44:43 | FULL_PAPER_RUN | START
+- 2026-11-19 01:44:47 | FULL_PAPER_RUN | data: Kaggle 918 rows; sources {'cleveland': 303, 'hungarian': 294, 'statlog': 270, 'va': 200, 'switzerland': 123}
+- 2026-11-19 01:44:48 | FULL_PAPER_RUN | linkage: unique 1.000, ambiguous 0.000, unmatched 0; sites {'cleveland': 303, 'hungarian': 293, 'va': 199, 'switzerland': 123}
+- 2026-11-19 01:45:03 | FULL_PAPER_RUN | shortcut audit: chol0 rate 0.187, P(HD|chol0) 0.884, site predictability macro AUC 0.912

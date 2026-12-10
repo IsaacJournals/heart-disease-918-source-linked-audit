@@ -1,0 +1,18 @@
+- 2026-11-12 14:45:34 | PHASE0 | START
+- 2026-11-12 14:45:36 | PHASE0 | data: Kaggle 918 rows; sources {'cleveland': 303, 'hungarian': 294, 'statlog': 270, 'va': 200, 'switzerland': 123}
+- 2026-11-12 14:45:37 | PHASE0 | linkage: unique 1.000, ambiguous 0.000, unmatched 0; sites {'cleveland': 303, 'hungarian': 293, 'va': 199, 'switzerland': 123}
+- 2026-11-12 14:45:58 | PHASE0 | shortcut audit: chol0 rate 0.187, P(HD|chol0) 0.884, site predictability macro AUC 0.912
+- 2026-11-12 14:50:43 | PHASE0 | nested CV + protocol done (80 + 30 rows)
+- 2026-11-12 14:57:43 | PHASE0 | DONE PHASE0: 🔴 REDESIGN: headline claims not supported (from PHASE0; confirmatory only after FULL_PAPER_RUN) | missing outputs: none | ZIP P13_outputs_PHASE0.zip (1.2 MB)
+- 2026-11-14 08:58:50 | STANDARD_RUN | START
+- 2026-11-14 08:58:59 | STANDARD_RUN | data: Kaggle 918 rows; sources {'cleveland': 303, 'hungarian': 294, 'statlog': 270, 'va': 200, 'switzerland': 123}
+- 2026-11-14 08:59:04 | STANDARD_RUN | linkage: unique 1.000, ambiguous 0.000, unmatched 0; sites {'cleveland': 303, 'hungarian': 293, 'va': 199, 'switzerland': 123}
+- 2026-11-14 08:59:28 | STANDARD_RUN | shortcut audit: chol0 rate 0.187, P(HD|chol0) 0.884, site predictability macro AUC 0.912
+- 2026-11-14 09:09:09 | STANDARD_RUN | nested CV + protocol done (120 + 50 rows)
+- 2026-11-14 09:27:10 | STANDARD_RUN | DONE STANDARD_RUN: 🟡 IMPROVE/REFRAME: lead with the claims that hold (from STANDARD_RUN; confirmatory only after FULL_PAPER_RUN) | missing outputs: none | ZIP P13_outputs_STANDARD_RUN.zip (2.9 MB)
+- 2026-11-14 10:01:10 | FULL_PAPER_RUN | START
+- 2026-11-14 10:01:14 | FULL_PAPER_RUN | data: Kaggle 918 rows; sources {'cleveland': 303, 'hungarian': 294, 'statlog': 270, 'va': 200, 'switzerland': 123}
+- 2026-11-14 10:01:15 | FULL_PAPER_RUN | linkage: unique 1.000, ambiguous 0.000, unmatched 0; sites {'cleveland': 303, 'hungarian': 293, 'va': 199, 'switzerland': 123}
+- 2026-11-14 10:01:38 | FULL_PAPER_RUN | shortcut audit: chol0 rate 0.187, P(HD|chol0) 0.884, site predictability macro AUC 0.912
+- 2026-11-14 11:06:10 | FULL_PAPER_RUN | nested CV + protocol done (400 + 150 rows)
+- 2026-11-14 11:52:12 | FULL_PAPER_RUN | DONE FULL_PAPER_RUN: 🟡 IMPROVE/REFRAME: lead with the claims that hold | missing outputs: none | ZIP P13_outputs_FULL_PAPER_RUN.zip (7.4 MB)
