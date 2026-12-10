@@ -1,0 +1,69 @@
+# Source linked audit of a published heart disease prediction result (918 row Kaggle benchmark)
+
+Code and result tables for the manuscript
+
+> R. Augustian Isaac. A Source Linked Audit of a Published Heart Disease Prediction Result on the 918 Row Kaggle Benchmark Across Four Hospitals.
+
+Author: R. Augustian Isaac, Department of Artificial Intelligence and Machine Learning, Saveetha Engineering College, Chennai, India (ORCID 0009-0004-6479-6885).
+
+## What is here
+
+| Folder | Content |
+|---|---|
+| `code/` | The six scripts as executed (see the note on cleaning below) |
+| `results/full_run/` | Tables, figures, configuration and audit report of the full analysis run of 14 November 2026 |
+| `results/remedial_fills/`, `remedial_labdet/`, `remedial_samerows/`, `remedial_splitcal/` | Tables and audit reports of the analyses added after the results were seen (exploratory) |
+| `docs/` | Run log (`P13_STATUS.md`) and the two change logs that record every analysis added after the results were seen |
+| `notebooks/P13_replication.ipynb` | Colab notebook that reruns everything in the order it was executed |
+| `SHA256SUMS.txt` | Checksum of every file in this release |
+
+| Script | What it does | Run time as executed (CPU) |
+|---|---|---|
+| `P13_pipeline.py` | Download, linkage of the 918 rows to the UCI source rows, table arms, random-split recipes, nested cross-validation, leave-one-hospital-out, calibration, SHAP, gates, figures. Modes `PHASE0`, `SMOKE_TEST`, `STANDARD_RUN`, `FULL_PAPER_RUN` through the environment variable `P13_MODE` | PHASE0 about 12 min; STANDARD_RUN about 28 min; FULL_PAPER_RUN about 1 h 51 min |
+| `P13_pooled_drop_bootstrap.py` | Pooled patient bootstrap of the drop at an unseen hospital, on saved predictions of the full run (17 November 2026). Derived file, see the note on cleaning | not recorded |
+| `P13_fills_repaired_only.py` | Arms `fills_only` and `zeros_only`, surrogate fidelity (19 November 2026) | about 15 min |
+| `P13_labdet_other_fills_v1.0.py` | Arms `labdet_only` and `other_only` (20 November 2026) | about 18 min |
+| `P13_same_rows_recipes_v1.0.py` | Recipes rerun on identical test rows (20 November 2026) | about 18 min |
+| `P13_split_sample_calibration_v1.0.py` | Cross-fitted and split-sample calibration shares (20 November 2026) | about 1 min |
+
+Run times are read from the run log and from file times; they are approximate.
+
+## Data
+
+No data file is distributed here. The scripts download the public files themselves:
+
+- Kaggle "Heart Failure Prediction Dataset" (fedesoriano), `heart.csv`, 918 rows: https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction . The licence field on the Kaggle page reads "Database: Open Database, Contents: (c) Original Authors".
+- UCI Machine Learning Repository, Heart Disease (Cleveland, Hungarian, Switzerland, VA Long Beach) and Statlog (Heart), both CC BY 4.0: https://archive.ics.uci.edu/dataset/45/heart+disease and https://archive.ics.uci.edu/dataset/145/statlog+heart .
+
+Tables that hold patient rows of these datasets (the label or the recorded values) and the saved per-row predictions were left out of `results/`; they are rebuilt by the scripts.
+
+## How to rerun
+
+Open `notebooks/P13_replication.ipynb` in Google Colab (CPU runtime) and run the cells in order. The notebook mounts Google Drive, because the scripts write to the folder `MyDrive/MI10_P13`, and it stops if that folder already holds results.
+
+The scripts can also be started by hand, in this order, from one folder that holds all six files:
+
+```
+P13_MODE=PHASE0 P13_IN_COLAB=1 python P13_pipeline.py
+P13_MODE=STANDARD_RUN P13_IN_COLAB=1 python P13_pipeline.py
+P13_MODE=FULL_PAPER_RUN P13_IN_COLAB=1 python P13_pipeline.py
+python P13_pooled_drop_bootstrap.py
+P13_MODE=FULL_PAPER_RUN P13_IN_COLAB=1 python P13_fills_repaired_only.py
+P13_MODE=FULL_PAPER_RUN P13_IN_COLAB=1 python P13_labdet_other_fills_v1.0.py
+P13_MODE=FULL_PAPER_RUN P13_IN_COLAB=1 python P13_same_rows_recipes_v1.0.py
+P13_MODE=FULL_PAPER_RUN P13_IN_COLAB=1 python P13_split_sample_calibration_v1.0.py
+```
+
+A run has succeeded when the script ends with the line `missing outputs: none`.
+
+## Environment of the executed run
+
+Python 3.13.18, scikit-learn 1.6.1, shap 0.54.1, numpy 2.4.6, pandas 2.2.3 (from `results/full_run/config/env_lock.json`), on Google Colab, CPU only. The versions of scipy, statsmodels, matplotlib, kagglehub and pyarrow were not recorded. With other versions small numerical differences are possible.
+
+## Note on cleaning
+
+Five scripts are the executed files with one change: the run account (an e-mail address) was removed. The sixth, `P13_pooled_drop_bootstrap.py`, is derived: the executed job script served three studies, so only the part for this study is released, with a short ending written for one study; its helper lines and the function `p13` are as executed. Because of this the checksum of `code/P13_pipeline.py` differs from the executed file, whose SHA-256 is `47fdf2dc5798ce0c9e07cf95012ebaf852f4495a460eb7621b3b18526616b919`. No line of analysis code was changed.
+
+## Licence and citation
+
+Code: MIT licence (see `LICENSE`). Please cite the article and the Zenodo record of this repository; the DOI is shown on the Zenodo record and in `CITATION.cff` of later releases.

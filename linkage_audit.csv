@@ -1,0 +1,2 @@
+kaggle_rows,source_rows,source_rows_expected_removed,kaggle_one_to_one,kaggle_one_to_many,kaggle_one_to_many_beyond_statlog,kaggle_ambiguous_site,kaggle_unmatched,source_rows_never_linked,source_rows_linked_by_several,statlog_rows,statlog_equal_to_a_cleveland_row,statlog_never_linked,non_statlog_never_linked,never_linked_cleveland,never_linked_hungarian,never_linked_switzerland,never_linked_va
+918,1190,272,646,272,2,0,0,0,0,270,270,0,0,0,0,0,0

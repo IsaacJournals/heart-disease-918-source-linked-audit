@@ -1,0 +1,2 @@
+cells_labdet,cells_other,cells_total,rows_with_labdet,rows_with_other,rows_with_both,labdet_by_field,other_by_field
+454,205,659,377,92,82,"{""ST_Slope"": 307, ""FastingBS"": 90, ""ExerciseAngina"": 55, ""RestingECG"": 2}","{""Oldpeak"": 62, ""RestingBP"": 59, ""MaxHR"": 55, ""Cholesterol"": 29}"

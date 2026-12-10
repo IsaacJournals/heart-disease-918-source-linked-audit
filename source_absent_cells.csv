@@ -1,0 +1,12 @@
+field,n_filled,purity_given_label,share_pos,by_site
+Age,0,,,
+Sex,0,,,
+ChestPainType,0,,,
+RestingBP,59,0.1694915254237288,0.6610169491525424,"{""va"": 56, ""switzerland"": 2, ""hungarian"": 1}"
+Cholesterol,29,0.10344827586206896,0.3793103448275862,"{""hungarian"": 22, ""va"": 7}"
+FastingBS,90,1.0,0.8444444444444444,"{""switzerland"": 75, ""hungarian"": 8, ""va"": 7}"
+RestingECG,2,1.0,1.0,"{""hungarian"": 1, ""switzerland"": 1}"
+MaxHR,55,0.14545454545454545,0.6363636363636364,"{""va"": 53, ""hungarian"": 1, ""switzerland"": 1}"
+ExerciseAngina,55,1.0,0.6363636363636364,"{""va"": 53, ""hungarian"": 1, ""switzerland"": 1}"
+Oldpeak,62,0.27419354838709675,0.6612903225806451,"{""va"": 56, ""switzerland"": 6}"
+ST_Slope,307,1.0,0.3745928338762215,"{""hungarian"": 189, ""va"": 101, ""switzerland"": 17}"

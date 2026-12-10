@@ -1,0 +1,5 @@
+site,n,positives,negatives,prevalence,auc_eligible
+cleveland,303,139,164,0.45874587458745875,True
+hungarian,293,106,187,0.36177474402730375,True
+switzerland,123,115,8,0.9349593495934959,False
+va,199,148,51,0.7437185929648241,True

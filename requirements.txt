@@ -1,0 +1,11 @@
+# versions recorded in the executed run (results/full_run/config/env_lock.json); Python 3.13.18
+scikit-learn==1.6.1
+shap==0.54.1
+numpy==2.4.6
+pandas==2.2.3
+# versions not recorded in the executed run
+scipy
+statsmodels
+matplotlib
+kagglehub>=0.4.1
+pyarrow

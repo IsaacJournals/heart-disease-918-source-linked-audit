@@ -1,0 +1,11 @@
+stage,accuracy,auc_eligible_sites
+"reported (base paper, one split)",0.9107,0.9401
+"base-style recipe, random split",0.8560606060606061,0.926575963718821
+"leakage-safe, random split",0.853373015873016,0.9181051373954602
+"leakage-safe, nested CV",0.854443454502257,0.9172292616636126
+"base-style recipe, LOSO",0.8115012353470283,0.8698412154149678
+"leakage-safe, LOSO",0.7991166111830349,0.8632264659653464
+"leakage-safe, LOSO, repaired",0.6870205760847826,0.7878791441222025
+"leakage-safe, LOSO, chol_dropped",0.8146785205320017,0.8616839383068012
+"leakage-safe, LOSO, missing_indicator",0.7841680673507229,0.8596926550641973
+"logistic reference, LOSO",0.8291055894344664,0.8868094393753724

@@ -1,0 +1,22 @@
+{
+  "title": "Code and result tables for a source linked audit of a published heart disease prediction result on the 918 row Kaggle benchmark",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Isaac, R. Augustian",
+      "affiliation": "Saveetha Engineering College, Chennai, India",
+      "orcid": "0009-0004-6479-6885"
+    }
+  ],
+  "description": "Scripts as executed, result tables, audit reports and a replication notebook for the manuscript \"A Source Linked Audit of a Published Heart Disease Prediction Result on the 918 Row Kaggle Benchmark Across Four Hospitals\". No data file is included; the scripts download the public Kaggle and UCI files.",
+  "keywords": [
+    "heart disease",
+    "data leakage",
+    "external validation",
+    "calibration",
+    "SHAP",
+    "Kaggle"
+  ]
+}
