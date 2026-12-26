@@ -16,6 +16,7 @@ Authors: M. Vijay Anand and R. Augustian Isaac (ORCID 0009-0004-6479-6885), Save
 | `docs/` | Run log (`P13_STATUS.md`) and the two change logs that record every analysis added after the results were seen |
 | `notebooks/P13_replication.ipynb` | Colab notebook that reruns everything in the order it was executed |
 | `results/recalc_26dec/` | Ladder under one cut rule and threshold-free metrics, per-hospital sensitivity, specificity and net benefit, and the two figures drawn from them (exploratory, 26 December 2026) |
+| `results/corrected_t_26dec/` | Corrected resampled t intervals (Nadeau and Bengio) for the contrasts reported with t intervals over seeds or repeats: 19 contrasts, with the uncorrected interval over the same units beside each (exploratory, 26 December 2026) |
 | `SHA256SUMS.txt` | Checksum of every file in this release |
 
 | Script | What it does | Run time as executed (CPU) |
@@ -27,6 +28,7 @@ Authors: M. Vijay Anand and R. Augustian Isaac (ORCID 0009-0004-6479-6885), Save
 | `P13_same_rows_recipes_v1.0.py` | Recipes rerun on identical test rows (20 November 2026) | about 18 min |
 | `P13_split_sample_calibration_v1.0.py` | Cross-fitted and split-sample calibration shares (20 November 2026) | about 1 min |
 | `P13_recalc_saved_predictions_v1.0.py` | Recomputes the ladder (AUC, Brier score, accuracy at a cut of 0.5) and the per-hospital classification measures from the saved predictions of the full run; no model is fitted (26 December 2026). Run outside Colab; needs the three prediction files of the full run in `./in` | about 1 min |
+| `P13_corrected_resampled_t_v1.0.py` | Recomputes the paired contrasts of the nested cross-validation and random-split protocols with the corrected resampled t interval, from the saved fold-level and seed-level tables in `results/`; no model is fitted. Usage: `python code/P13_corrected_resampled_t_v1.0.py . results/corrected_t_26dec` | under 1 min |
 
 Run times are read from the run log and from file times; they are approximate.
 

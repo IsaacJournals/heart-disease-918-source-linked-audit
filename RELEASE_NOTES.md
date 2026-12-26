@@ -1,3 +1,7 @@
+# Release v1.2.0
+
+Added: `code/P13_corrected_resampled_t_v1.0.py` and `results/corrected_t_26dec/corrected_resampled_t.csv` (corrected resampled t intervals for 19 paired contrasts of the nested cross-validation and random-split protocols). This is an exploratory sensitivity analysis of 26 December 2026 on saved result tables; no model was fitted, no earlier file was changed and no pre-declared gate was changed.
+
 # Release v1.1.1
 
 Author list corrected (four authors, see `README.md` and `CITATION.cff`). No code or result file was changed.
