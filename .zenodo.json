@@ -21,7 +21,8 @@
     },
     {
       "name": "Gunasekar, S.",
-      "affiliation": "Rajalakshmi Engineering College, Chennai, India"
+      "affiliation": "Rajalakshmi Engineering College, Chennai, India",
+      "orcid": "0000-0002-4184-1565"
     }
   ],
   "description": "Scripts as executed, result tables, audit reports and a replication notebook for the manuscript \"Decomposing a Reported Heart Disease Prediction Accuracy into Leakage Hospital Transport and Data Repair on the 918 Row Kaggle Benchmark\". No data file is included; the scripts download the public Kaggle and UCI files.",

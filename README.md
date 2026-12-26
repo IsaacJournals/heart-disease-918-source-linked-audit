@@ -4,7 +4,7 @@ Code and result tables for the manuscript
 
 > M. Vijay Anand, R. Augustian Isaac, A. Jaffar Sadiq Ali, S. Gunasekar. Decomposing a Reported Heart Disease Prediction Accuracy into Leakage Hospital Transport and Data Repair on the 918 Row Kaggle Benchmark.
 
-Authors: M. Vijay Anand (ORCID 0000-0002-9182-9265) and R. Augustian Isaac (ORCID 0009-0004-6479-6885), Saveetha Engineering College, Chennai, India; A. Jaffar Sadiq Ali (ORCID 0009-0003-4958-8319), Sri Muthukumaran Institute of Technology, Chennai, India; S. Gunasekar, Rajalakshmi Engineering College, Chennai, India. Corresponding author: R. Augustian Isaac. An earlier title of the manuscript was "A Source Linked Audit of a Published Heart Disease Prediction Result on the 918 Row Kaggle Benchmark Across Four Hospitals".
+Authors: M. Vijay Anand (ORCID 0000-0002-9182-9265) and R. Augustian Isaac (ORCID 0009-0004-6479-6885), Saveetha Engineering College, Chennai, India; A. Jaffar Sadiq Ali (ORCID 0009-0003-4958-8319), Sri Muthukumaran Institute of Technology, Chennai, India; S. Gunasekar (ORCID 0000-0002-4184-1565), Rajalakshmi Engineering College, Chennai, India. Corresponding author: R. Augustian Isaac. An earlier title of the manuscript was "A Source Linked Audit of a Published Heart Disease Prediction Result on the 918 Row Kaggle Benchmark Across Four Hospitals".
 
 ## What is here
 
