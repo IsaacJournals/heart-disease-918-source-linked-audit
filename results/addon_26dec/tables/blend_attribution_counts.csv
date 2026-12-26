@@ -1,0 +1,17 @@
+variant,arm,site,refits_ok,draws,first_skip_reason
+no_outlier_filter,as_published,cleveland,50,50,
+no_outlier_filter,as_published,hungarian,50,50,
+no_outlier_filter,as_published,switzerland,50,50,
+no_outlier_filter,as_published,va,50,50,
+no_outlier_filter,repaired,cleveland,50,50,
+no_outlier_filter,repaired,hungarian,50,50,
+no_outlier_filter,repaired,switzerland,50,50,
+no_outlier_filter,repaired,va,50,50,
+recipe,as_published,cleveland,50,50,
+recipe,as_published,hungarian,50,50,
+recipe,as_published,switzerland,0,50,"skipped: blend could not be fitted (ValueError: Found array with 0 sample(s) (shape=(0,)) while a minimum of 1 is required.)"
+recipe,as_published,va,50,50,
+recipe,repaired,cleveland,50,50,
+recipe,repaired,hungarian,50,50,
+recipe,repaired,switzerland,0,50,"skipped: blend could not be fitted (ValueError: Found array with 0 sample(s) (shape=(0,)) while a minimum of 1 is required.)"
+recipe,repaired,va,50,50,

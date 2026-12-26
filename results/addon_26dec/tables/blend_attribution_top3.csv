@@ -1,0 +1,15 @@
+variant,arm,site,n_refits,top1,v1,top2,v2,top3,v3
+no_outlier_filter,as_published,cleveland,50,ChestPainType,0.13585835230198362,Oldpeak,0.09653159078515179,MaxHR,0.09275989199775787
+no_outlier_filter,as_published,hungarian,50,ST_Slope,0.320833023114962,ChestPainType,0.05193723343142423,ExerciseAngina,0.036676772794544975
+no_outlier_filter,as_published,switzerland,50,FastingBS,0.06742896032513382,ST_Slope,0.03301732735873347,ChestPainType,0.03188446194729673
+no_outlier_filter,as_published,va,50,ST_Slope,0.15090342749800145,Oldpeak,0.09693555802762426,ExerciseAngina,0.050351819436292564
+no_outlier_filter,repaired,cleveland,50,ChestPainType,0.13585835230198362,Oldpeak,0.09653159078515179,MaxHR,0.0927598919977579
+no_outlier_filter,repaired,hungarian,50,Oldpeak,0.1250240191100416,ChestPainType,0.12266808397890586,ExerciseAngina,0.10547848157942476
+no_outlier_filter,repaired,switzerland,50,ChestPainType,0.04569883291452454,ST_Slope,0.035317345167376085,ExerciseAngina,0.0276565545908364
+no_outlier_filter,repaired,va,50,ChestPainType,0.07791178315390923,Age,0.07441363648538325,Cholesterol,0.06379151101827632
+recipe,as_published,cleveland,50,ChestPainType,0.12490760984621431,MaxHR,0.09854482868012719,Oldpeak,0.09388838357474473
+recipe,as_published,hungarian,50,ST_Slope,0.2905902532828108,ChestPainType,0.0623852452398804,Oldpeak,0.037040241313930126
+recipe,as_published,va,50,ST_Slope,0.1561517208012238,Oldpeak,0.0881312984228479,ExerciseAngina,0.05514400145476976
+recipe,repaired,cleveland,50,ChestPainType,0.12490760984621431,MaxHR,0.09854482868012719,Oldpeak,0.09388838357474473
+recipe,repaired,hungarian,50,ChestPainType,0.13524045816595562,ExerciseAngina,0.11312077327739514,Oldpeak,0.11177268237857829
+recipe,repaired,va,50,MaxHR,0.052065173120532764,FastingBS,0.049025182226489265,RestingECG,0.047875481920317736

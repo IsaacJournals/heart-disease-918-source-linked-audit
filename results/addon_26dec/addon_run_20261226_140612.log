@@ -1,0 +1,53 @@
+MODE=FULL_PAPER_RUN | sklearn=1.6.1 | shap=0.54.1 | CPU-only
+Manuscript eligibility: ELIGIBLE (if all gates PASS)
+outputs: /content/drive/MyDrive/MI10_P13/addon_26dec/project_outputs | free 230.2 GB
+Est. ~2-3 h (CPU; finished blocks are reused after a disconnect)
+- 2026-12-26 14:06:23 | FULL_PAPER_RUN | START
+Kaggle auth missing: anonymous kagglehub download of the public dataset is attempted
+Using Colab cache for faster access to the 'heart-failure-prediction' dataset.
+saved /content/drive/MyDrive/MI10_P13/addon_26dec/project_outputs/data_audit/DATA_PROVENANCE.md
+- 2026-12-26 14:06:27 | FULL_PAPER_RUN | data: Kaggle 918 rows; sources {'cleveland': 303, 'hungarian': 294, 'statlog': 270, 'va': 200, 'switzerland': 123}
+saved /content/drive/MyDrive/MI10_P13/addon_26dec/project_outputs/data_audit/linkage.csv shape=(918, 10)
+saved /content/drive/MyDrive/MI10_P13/addon_26dec/project_outputs/tables/linkage_summary.csv shape=(1, 14)
+saved /content/drive/MyDrive/MI10_P13/addon_26dec/project_outputs/tables/linkage_audit.csv shape=(1, 18)
+saved /content/drive/MyDrive/MI10_P13/addon_26dec/project_outputs/tables/source_absent_cells.csv shape=(11, 5)
+- 2026-12-26 14:06:28 | FULL_PAPER_RUN | linkage: unique 1.000, ambiguous 0.000, unmatched 0; sites {'cleveland': 303, 'hungarian': 293, 'va': 199, 'switzerland': 123}
+saved /content/drive/MyDrive/MI10_P13/addon_26dec/project_outputs/tables/shortcut_audit.csv shape=(5, 10)
+saved /content/drive/MyDrive/MI10_P13/addon_26dec/project_outputs/tables/site_profile.csv shape=(4, 6)
+       site   n  positives  negatives  prevalence  auc_eligible
+  cleveland 303        139        164    0.458746          True
+  hungarian 293        106        187    0.361775          True
+switzerland 123        115          8    0.934959         False
+         va 199        148         51    0.743719          True
+saved /content/drive/MyDrive/MI10_P13/addon_26dec/project_outputs/tables/site_predictability.csv shape=(5, 8)
+- 2026-12-26 14:06:50 | FULL_PAPER_RUN | shortcut audit: chol0 rate 0.187, P(HD|chol0) 0.884, site predictability macro AUC 0.912
+[     38s] mode FULL_PAPER_RUN | model version p13-v1.1 | sklearn 1.6.1 | rows 918 | local dummy False
+[     41s] part 1: logistic random split done (30 seeds)
+[     52s] part 1 check: {'check': "blend 'safe' seed 0 refitted vs saved protocol table", 'status': 'PASS', 'max_abs_diff': 5.551115123125783e-17}
+[    110s] part 2: nested fills_only repeat 0 done
+[    167s] part 2: nested zeros_only repeat 0 done
+[    167s] part 2 check: {'check': 'saved fills/zeros fold table vs repeat 0 recomputed here', 'status': 'PASS', 'max_abs_diff': 1.1102230246251565e-16, 'saved_rows': 200}
+[    167s] part 2: fold table ready (200 rows; saved table of the earlier remedial job, verified on repeat 0)
+[    224s] part 2: nested repaired repeat 0 done
+[    224s] part 2 check: {'check': 'repaired repeat 0 recomputed vs saved nested_cv.csv', 'status': 'PASS', 'max_abs_diff': 0.0}
+[    347s] part 3 design: {'seconds_per_refit_timed': 7.735381364822388, 'timed_refits': 16, 'cells': 16, 'budget_s': 7920.000000000001, 'refits_design': 50, 'refits_used': 50, 'n_perm': 5, 'estimated_total_s': 6188.30509185791, 'reduced': False}
+[    866s] part 3: recipe as_published cleveland done (50 draws)
+[   1281s] part 3: recipe as_published hungarian done (50 draws)
+[   1283s] part 3: recipe as_published switzerland done (50 draws)
+[   1673s] part 3: recipe as_published va done (50 draws)
+[   2207s] part 3: no_outlier_filter as_published cleveland done (50 draws)
+[   2633s] part 3: no_outlier_filter as_published hungarian done (50 draws)
+[   2972s] part 3: no_outlier_filter as_published switzerland done (50 draws)
+[   3377s] part 3: no_outlier_filter as_published va done (50 draws)
+[   3435s] part 3: pooled blend as_published done
+[   3979s] part 3: recipe repaired cleveland done (50 draws)
+[   4446s] part 3: recipe repaired hungarian done (50 draws)
+[   4449s] part 3: recipe repaired switzerland done (50 draws)
+[   4823s] part 3: recipe repaired va done (50 draws)
+[   5374s] part 3: no_outlier_filter repaired cleveland done (50 draws)
+[   5858s] part 3: no_outlier_filter repaired hungarian done (50 draws)
+[   6211s] part 3: no_outlier_filter repaired switzerland done (50 draws)
+[   6658s] part 3: no_outlier_filter repaired va done (50 draws)
+[   6718s] part 3: pooled blend repaired done
+[   6744s] total runtime 6744 s
+missing outputs: none

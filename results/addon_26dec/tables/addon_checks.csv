@@ -1,0 +1,4 @@
+check,status,max_abs_diff,split_prevalence_max_abs_diff,saved_rows
+blend 'safe' seed 0 refitted vs saved protocol table,PASS,5.551115123125783e-17,0.0,
+saved fills/zeros fold table vs repeat 0 recomputed here,PASS,1.1102230246251565e-16,,200.0
+repaired repeat 0 recomputed vs saved nested_cv.csv,PASS,0.0,,

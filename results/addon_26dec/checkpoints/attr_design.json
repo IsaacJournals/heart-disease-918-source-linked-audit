@@ -1,0 +1,11 @@
+{
+ "seconds_per_refit_timed": 7.735381364822388,
+ "timed_refits": 16,
+ "cells": 16,
+ "budget_s": 7920.000000000001,
+ "refits_design": 50,
+ "refits_used": 50,
+ "n_perm": 5,
+ "estimated_total_s": 6188.30509185791,
+ "reduced": false
+}
