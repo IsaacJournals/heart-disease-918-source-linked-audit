@@ -1,0 +1,2 @@
+check,status,tolerance,max_abs_diff,seeds_compared,same_n,all_values_finite,same_seed_set
+"30 seeds of protocol 'safe' refitted vs saved protocol_inflation.csv (acc at cut, auc, brier, logloss, n_train, n_test)",PASS,1e-09,1.1102230246251565e-16,30,True,True,True

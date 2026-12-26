@@ -18,6 +18,7 @@ Authors: M. Vijay Anand (ORCID 0000-0002-9182-9265) and R. Augustian Isaac (ORCI
 | `results/recalc_26dec/` | Ladder under one cut rule and threshold-free metrics, per-hospital sensitivity, specificity and net benefit, and the two figures drawn from them (exploratory, 26 December 2026) |
 | `results/corrected_t_26dec/` | Corrected resampled t intervals (Nadeau and Bengio) for the contrasts reported with t intervals over seeds or repeats: 19 contrasts, with the uncorrected interval over the same units beside each (exploratory, 26 December 2026) |
 | `results/addon_26dec/` | Add-on run of 26 December 2026 (exploratory): logistic reference on the 30 leakage-safe random splits, permutation attribution on the 11-learner blend per hospital (two recipe variants), corrected resampled t intervals for the fills-only and zeros-only arms, per-hospital stability tables, audit report, run log and Fig. 4 of the manuscript with its source file |
+| `results/addon2_26dec/` | Second add-on run of 26 December 2026 (exploratory): the 30 leakage-safe random splits refitted to save the fitted blend weights, the chosen cuts and the per-row test predictions; every seed reproduces its saved test metrics (largest difference 1.1e-16); summaries, audit report and run log |
 | `SHA256SUMS.txt` | Checksum of every file in this release |
 
 | Script | What it does | Run time as executed (CPU) |
@@ -33,6 +34,8 @@ Authors: M. Vijay Anand (ORCID 0000-0002-9182-9265) and R. Augustian Isaac (ORCI
 | `P13_addon_blend_shap_lr_split_v1.0.py` | Add-on run of 26 December 2026: logistic reference on the 30 leakage-safe random splits, fold tables of the fills-only and zeros-only arms, and a permutation attribution on the blend refitted per hospital (50 bootstrap refits, 5 permutations, variants `recipe` and `no_outlier_filter`). Started from `notebooks/P13_addon_v1.0.ipynb` | about 1 h 52 min |
 | `P13_addon_attribution_summary_v1.0.py` | Per-hospital within-hospital median and 5th percentile, pair-level flags and the pooled-model summary of the add-on attribution, and the same flags for the TreeSHAP surrogate of the full run; reads saved tables only | under 1 min |
 | `P13_fig4_ladder_auc_v1.0.py` | Draws Fig. 4 of the manuscript (AUC at each step of the ladder, blend and logistic reference) from `results/recalc_26dec/ladder_unified.csv` and `results/addon_26dec/tables/lr_random_split_summary.csv`; no model is fitted | under 1 min |
+| `P13_addon2_blend_weights_v1.0.py` | Second add-on run of 26 December 2026: refits the 30 leakage-safe random splits with the pipeline's own functions and saves the blend weights, cuts, validation accuracy and per-row predictions; stops if the saved test metrics are not reproduced within 1e-9. Started from `notebooks/P13_addon2_v1.0.ipynb` | about 9 min |
+| `P13_corrected_resampled_t_extra_v1.0.py` | Corrected resampled t intervals for five further contrasts (repaired and label-determined fills only against fills only, for both models; leakage-safe model on the filtered test rows); reads saved tables only; writes `results/corrected_t_26dec/corrected_resampled_t_extra.csv` | under 1 min |
 
 Run times are read from the run log and from file times; they are approximate.
 
