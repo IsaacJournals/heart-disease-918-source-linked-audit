@@ -1,0 +1,65 @@
+{
+ "csv": "fig4.csv",
+ "sha256": "4f1603750c3f34d8bb22b54949d580559e7d6bddb10ea9c2e01b23be292a6c7c",
+ "x": "step",
+ "y": "auc",
+ "group": "model",
+ "values": [
+  {
+   "x": "Random split",
+   "group": "Blend",
+   "value": 0.918,
+   "lo": 0.91,
+   "hi": 0.926
+  },
+  {
+   "x": "Random split",
+   "group": "Logistic",
+   "value": 0.92,
+   "lo": 0.913,
+   "hi": 0.927
+  },
+  {
+   "x": "Nested CV",
+   "group": "Blend",
+   "value": 0.908,
+   "lo": 0.902,
+   "hi": 0.914
+  },
+  {
+   "x": "Nested CV",
+   "group": "Logistic",
+   "value": 0.921,
+   "lo": 0.919,
+   "hi": 0.922
+  },
+  {
+   "x": "Held-out hospital",
+   "group": "Blend",
+   "value": 0.87,
+   "lo": 0.847,
+   "hi": 0.893
+  },
+  {
+   "x": "Held-out hospital",
+   "group": "Logistic",
+   "value": 0.892,
+   "lo": 0.87,
+   "hi": 0.911
+  },
+  {
+   "x": "Held-out repaired",
+   "group": "Blend",
+   "value": 0.774,
+   "lo": 0.742,
+   "hi": 0.803
+  },
+  {
+   "x": "Held-out repaired",
+   "group": "Logistic",
+   "value": 0.833,
+   "lo": 0.806,
+   "hi": 0.858
+  }
+ ]
+}

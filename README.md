@@ -4,7 +4,7 @@ Code and result tables for the manuscript
 
 > M. Vijay Anand, R. Augustian Isaac, A. Jaffar Sadiq Ali, S. Gunasekar. Decomposing a Reported Heart Disease Prediction Accuracy into Leakage Hospital Transport and Data Repair on the 918 Row Kaggle Benchmark.
 
-Authors: M. Vijay Anand and R. Augustian Isaac (ORCID 0009-0004-6479-6885), Saveetha Engineering College, Chennai, India; A. Jaffar Sadiq Ali, Sri Muthukumaran Institute of Technology, Chennai, India; S. Gunasekar, Rajalakshmi Engineering College, Chennai, India. Corresponding author: R. Augustian Isaac. An earlier title of the manuscript was "A Source Linked Audit of a Published Heart Disease Prediction Result on the 918 Row Kaggle Benchmark Across Four Hospitals".
+Authors: M. Vijay Anand (ORCID 0000-0002-9182-9265) and R. Augustian Isaac (ORCID 0009-0004-6479-6885), Saveetha Engineering College, Chennai, India; A. Jaffar Sadiq Ali (ORCID 0009-0003-4958-8319), Sri Muthukumaran Institute of Technology, Chennai, India; S. Gunasekar, Rajalakshmi Engineering College, Chennai, India. Corresponding author: R. Augustian Isaac. An earlier title of the manuscript was "A Source Linked Audit of a Published Heart Disease Prediction Result on the 918 Row Kaggle Benchmark Across Four Hospitals".
 
 ## What is here
 
@@ -17,6 +17,7 @@ Authors: M. Vijay Anand and R. Augustian Isaac (ORCID 0009-0004-6479-6885), Save
 | `notebooks/P13_replication.ipynb` | Colab notebook that reruns everything in the order it was executed |
 | `results/recalc_26dec/` | Ladder under one cut rule and threshold-free metrics, per-hospital sensitivity, specificity and net benefit, and the two figures drawn from them (exploratory, 26 December 2026) |
 | `results/corrected_t_26dec/` | Corrected resampled t intervals (Nadeau and Bengio) for the contrasts reported with t intervals over seeds or repeats: 19 contrasts, with the uncorrected interval over the same units beside each (exploratory, 26 December 2026) |
+| `results/addon_26dec/` | Add-on run of 26 December 2026 (exploratory): logistic reference on the 30 leakage-safe random splits, permutation attribution on the 11-learner blend per hospital (two recipe variants), corrected resampled t intervals for the fills-only and zeros-only arms, per-hospital stability tables, audit report, run log and Fig. 4 of the manuscript with its source file |
 | `SHA256SUMS.txt` | Checksum of every file in this release |
 
 | Script | What it does | Run time as executed (CPU) |
@@ -29,6 +30,9 @@ Authors: M. Vijay Anand and R. Augustian Isaac (ORCID 0009-0004-6479-6885), Save
 | `P13_split_sample_calibration_v1.0.py` | Cross-fitted and split-sample calibration shares (20 November 2026) | about 1 min |
 | `P13_recalc_saved_predictions_v1.0.py` | Recomputes the ladder (AUC, Brier score, accuracy at a cut of 0.5) and the per-hospital classification measures from the saved predictions of the full run; no model is fitted (26 December 2026). Run outside Colab; needs the three prediction files of the full run in `./in` | about 1 min |
 | `P13_corrected_resampled_t_v1.0.py` | Recomputes the paired contrasts of the nested cross-validation and random-split protocols with the corrected resampled t interval, from the saved fold-level and seed-level tables in `results/`; no model is fitted. Usage: `python code/P13_corrected_resampled_t_v1.0.py . results/corrected_t_26dec` | under 1 min |
+| `P13_addon_blend_shap_lr_split_v1.0.py` | Add-on run of 26 December 2026: logistic reference on the 30 leakage-safe random splits, fold tables of the fills-only and zeros-only arms, and a permutation attribution on the blend refitted per hospital (50 bootstrap refits, 5 permutations, variants `recipe` and `no_outlier_filter`). Started from `notebooks/P13_addon_v1.0.ipynb` | about 1 h 52 min |
+| `P13_addon_attribution_summary_v1.0.py` | Per-hospital within-hospital median and 5th percentile, pair-level flags and the pooled-model summary of the add-on attribution, and the same flags for the TreeSHAP surrogate of the full run; reads saved tables only | under 1 min |
+| `P13_fig4_ladder_auc_v1.0.py` | Draws Fig. 4 of the manuscript (AUC at each step of the ladder, blend and logistic reference) from `results/recalc_26dec/ladder_unified.csv` and `results/addon_26dec/tables/lr_random_split_summary.csv`; no model is fitted | under 1 min |
 
 Run times are read from the run log and from file times; they are approximate.
 

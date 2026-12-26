@@ -9,3 +9,5 @@
   - `tables/blend_attribution*.csv`: permutation attribution on the 11-learner blend per hospital (50 bootstrap refits, 5 permutations), for the as-published and repaired tables and for two variants (recipe as it stands, three hospitals; recipe without its outlier filter, four hospitals), with between-hospital and within-hospital Spearman agreement. This is a permutation measure, not SHAP.
   - `tables/fills_zeros_means.csv`, `tables/fills_zeros_corrected_t_run.csv`: the fills-only and zeros-only values as written by the run (same values as `fills_zeros_corrected_t.csv`).
   - `checkpoints/attr_design.json`: timed case and number of refits used.
+  - `tables/blend_attribution_per_hospital.csv`, `tables/blend_attribution_pairs.csv`, `tables/blend_attribution_pooled_model.csv`, `tables/surrogate_shap_pairs.csv`: per-hospital stability, pair-level flags, pooled-model summary and the same flags for the surrogate, written by `code/P13_addon_attribution_summary_v1.0.py` from the saved tables (sections 4 and 5 of `ADDON_AUDIT.md`).
+  - `figures/fig4.*`, `figures/fig4_source.json`: Fig. 4 of the manuscript, written by `code/P13_fig4_ladder_auc_v1.0.py`.

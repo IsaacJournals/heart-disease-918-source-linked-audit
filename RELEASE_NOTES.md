@@ -1,3 +1,7 @@
+# Release v1.3.0
+
+Added: the add-on run of 26 December 2026 (`code/P13_addon_blend_shap_lr_split_v1.0.py`, `notebooks/P13_addon_v1.0.ipynb`, `results/addon_26dec/`): the logistic reference on the 30 leakage-safe random splits, a permutation attribution on the 11-learner blend refitted per hospital (two recipe variants), and corrected resampled t intervals for the fills-only and zeros-only arms. Also added: `code/P13_addon_attribution_summary_v1.0.py` (per-hospital stability, pair-level flags, pooled-model summary) and `code/P13_fig4_ladder_auc_v1.0.py` (Fig. 4 of the manuscript, now with the logistic value under the random split). These analyses are exploratory and were added after the results were seen; no earlier file was changed and no pre-declared gate was changed. ORCID iDs of two authors were added to the metadata.
+
 # Release v1.2.0
 
 Added: `code/P13_corrected_resampled_t_v1.0.py` and `results/corrected_t_26dec/corrected_resampled_t.csv` (corrected resampled t intervals for 19 paired contrasts of the nested cross-validation and random-split protocols). This is an exploratory sensitivity analysis of 26 December 2026 on saved result tables; no model was fitted, no earlier file was changed and no pre-declared gate was changed.

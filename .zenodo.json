@@ -1,12 +1,13 @@
 {
   "title": "Code and result tables for decomposing a reported heart disease prediction accuracy on the 918 row Kaggle benchmark",
   "upload_type": "software",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "license": "MIT",
   "creators": [
     {
       "name": "Vijay Anand, M.",
-      "affiliation": "Saveetha Engineering College, Chennai, India"
+      "affiliation": "Saveetha Engineering College, Chennai, India",
+      "orcid": "0000-0002-9182-9265"
     },
     {
       "name": "Isaac, R. Augustian",
@@ -15,7 +16,8 @@
     },
     {
       "name": "Jaffar Sadiq Ali, A.",
-      "affiliation": "Sri Muthukumaran Institute of Technology, Chennai, India"
+      "affiliation": "Sri Muthukumaran Institute of Technology, Chennai, India",
+      "orcid": "0009-0003-4958-8319"
     },
     {
       "name": "Gunasekar, S.",
