@@ -1,0 +1,90 @@
+step,arm,model,unit,metric,value,lo,hi,n
+random_split,as_published,fwc_global_both,t over 30 seeds,acc_tuned_cut,0.8560606060606061,0.8459506609985821,0.8661705511226301,154
+random_split,as_published,fwc_global_both,t over 30 seeds,auc,0.926575963718821,0.9198038982834249,0.9333480291542171,154
+random_split,as_published,fwc_global_both,t over 30 seeds,brier,0.11298603785547666,0.10509550065531792,0.1208765750556354,154
+random_split,as_published,fwc_global_both,t over 30 seeds,logloss,0.36900062724499516,0.34744764955631036,0.39055360493367997,154
+random_split,as_published,fwc_global_iqr,t over 30 seeds,acc_tuned_cut,0.8653679653679653,0.8558605113424474,0.8748754193934832,154
+random_split,as_published,fwc_global_iqr,t over 30 seeds,auc,0.9256377551020408,0.9185270525908698,0.9327484576132119,154
+random_split,as_published,fwc_global_iqr,t over 30 seeds,brier,0.11348479415856014,0.10427716488978649,0.12269242342733379,154
+random_split,as_published,fwc_global_iqr,t over 30 seeds,logloss,0.37205649417267456,0.3476949419555497,0.39641804638979944,154
+random_split,as_published,fwc_global_mi,t over 30 seeds,acc_tuned_cut,0.8557539682539682,0.8477787800306611,0.8637291564772753,168
+random_split,as_published,fwc_global_mi,t over 30 seeds,auc,0.9193930704898445,0.9116672531191603,0.9271188878605288,168
+random_split,as_published,fwc_global_mi,t over 30 seeds,brier,0.1122859339895681,0.10574705459451758,0.11882481338461862,168
+random_split,as_published,fwc_global_mi,t over 30 seeds,logloss,0.37167351050680614,0.35355309443428107,0.3897939265793312,168
+random_split,as_published,fwc_safe,t over 30 seeds,acc_tuned_cut,0.853373015873016,0.8440250365544107,0.8627209951916212,168
+random_split,as_published,fwc_safe,t over 30 seeds,auc,0.9181051373954602,0.9100618457233268,0.9261484290675935,168
+random_split,as_published,fwc_safe,t over 30 seeds,brier,0.11027861245695696,0.10455633046537512,0.1160008944485388,168
+random_split,as_published,fwc_safe,t over 30 seeds,logloss,0.3637364505807529,0.3479189557442564,0.37955394541724935,168
+random_split,as_published,fwc_safe_on_filtered_test,t over 30 seeds,acc_tuned_cut,0.8544823508365977,0.8449764644020261,0.8639882372711694,155
+random_split,as_published,fwc_safe_on_filtered_test,t over 30 seeds,auc,0.9197744242817477,0.9123301990584523,0.9272186495050432,155
+random_split,as_published,fwc_safe_on_filtered_test,t over 30 seeds,brier,0.10972498220752061,0.10418586925621141,0.11526409515882981,155
+random_split,as_published,fwc_safe_on_filtered_test,t over 30 seeds,logloss,0.36147426256986404,0.3463025966755685,0.37664592846415956,155
+nested_cv,as_published,fwc_blend,t over 10 repeats,auc,0.9080871903207222,0.9017647044492,0.9144096761922443,918
+nested_cv,as_published,fwc_blend,t over 10 repeats,brier,0.1137179808561792,0.11064615107719727,0.11678981063516111,918
+nested_cv,as_published,fwc_blend,t over 10 repeats,acc_cut0.5,0.8546840958605666,0.8506566837665884,0.8587115079545448,918
+nested_cv,as_published,ref_lr,t over 10 repeats,auc,0.9207077011714999,0.9189794037169051,0.9224359986260947,918
+nested_cv,as_published,ref_lr,t over 10 repeats,brier,0.10682082583011435,0.10599377294025364,0.10764787871997505,918
+nested_cv,as_published,ref_lr,t over 10 repeats,acc_cut0.5,0.8579520697167755,0.8565678086373129,0.8593363307962382,918
+nested_cv,chol_dropped,fwc_blend,t over 10 repeats,auc,0.9106654503552909,0.9052590249213999,0.9160718757891819,918
+nested_cv,chol_dropped,fwc_blend,t over 10 repeats,brier,0.11631735569552304,0.10957541534287549,0.12305929604817059,918
+nested_cv,chol_dropped,fwc_blend,t over 10 repeats,acc_cut0.5,0.8541394335511983,0.8482224457547382,0.8600564213476584,918
+nested_cv,chol_dropped,ref_lr,t over 10 repeats,auc,0.9207091415402342,0.9188952626159773,0.9225230204644911,918
+nested_cv,chol_dropped,ref_lr,t over 10 repeats,brier,0.1070572136419617,0.10623058184109195,0.10788384544283146,918
+nested_cv,chol_dropped,ref_lr,t over 10 repeats,acc_cut0.5,0.8577342047930283,0.855818368976782,0.8596500406092746,918
+nested_cv,missing_indicator,fwc_blend,t over 10 repeats,auc,0.9159696082197042,0.9089047203784179,0.9230344960609905,918
+nested_cv,missing_indicator,fwc_blend,t over 10 repeats,brier,0.10983590035748914,0.10666722938475266,0.11300457133022561,918
+nested_cv,missing_indicator,fwc_blend,t over 10 repeats,acc_cut0.5,0.8570806100217865,0.8527372340768309,0.8614239859667421,918
+nested_cv,missing_indicator,ref_lr,t over 10 repeats,auc,0.9267711734203956,0.9251932320985317,0.9283491147422596,918
+nested_cv,missing_indicator,ref_lr,t over 10 repeats,brier,0.10216709722375834,0.10139276775775236,0.10294142668976433,918
+nested_cv,missing_indicator,ref_lr,t over 10 repeats,acc_cut0.5,0.8685185185185185,0.8666079726409915,0.8704290643960454,918
+nested_cv,repaired,fwc_blend,t over 10 repeats,auc,0.8554796427885538,0.8450843340601492,0.8658749515169585,918
+nested_cv,repaired,fwc_blend,t over 10 repeats,brier,0.15046145357341467,0.14554038811813658,0.15538251902869277,918
+nested_cv,repaired,fwc_blend,t over 10 repeats,acc_cut0.5,0.7894335511982572,0.7855450721210442,0.7933220302754702,918
+nested_cv,repaired,ref_lr,t over 10 repeats,auc,0.8724961590167084,0.8708563632383524,0.8741359547950645,918
+nested_cv,repaired,ref_lr,t over 10 repeats,brier,0.14188333122825664,0.1411158624066123,0.14265080004990097,918
+nested_cv,repaired,ref_lr,t over 10 repeats,acc_cut0.5,0.7911764705882353,0.7881019464585061,0.7942509947179645,918
+loso_pooled_918,as_published,fwc_basestyle,"patient bootstrap, no refit",auc,0.883305920106739,0.8601946339581448,0.9058677993390867,837
+loso_pooled_918,as_published,fwc_basestyle,"patient bootstrap, no refit",brier,0.13680828972171039,0.12213842632752013,0.15121829463129144,837
+loso_pooled_918,as_published,fwc_basestyle,"patient bootstrap, no refit",acc_cut0.5,0.8064516129032258,0.7801672640382318,0.8315710872162483,837
+loso_macro_4_hospitals,as_published,fwc_basestyle,unweighted mean of 4 hospitals,acc_cut0.5,0.8115012353470283,,,837
+loso_macro_4_hospitals,as_published,fwc_basestyle,unweighted mean of 4 hospitals,brier,0.131978199698035,,,837
+loso_pooled_918,as_published,fwc_blend,"patient bootstrap, no refit",auc,0.8697138467447668,0.8466562064339328,0.8926493069960331,918
+loso_pooled_918,as_published,fwc_blend,"patient bootstrap, no refit",brier,0.1438244434762801,0.12981537361454557,0.15857747984458515,918
+loso_pooled_918,as_published,fwc_blend,"patient bootstrap, no refit",acc_cut0.5,0.8017429193899782,0.7745098039215687,0.8289760348583878,918
+loso_macro_4_hospitals,as_published,fwc_blend,unweighted mean of 4 hospitals,acc_cut0.5,0.7991166111830349,,,918
+loso_macro_4_hospitals,as_published,fwc_blend,unweighted mean of 4 hospitals,brier,0.14316148925074215,,,918
+loso_pooled_918,as_published,ref_lr,"patient bootstrap, no refit",auc,0.8915882465911275,0.8704101972698314,0.9105943288897379,918
+loso_pooled_918,as_published,ref_lr,"patient bootstrap, no refit",brier,0.1280142456249822,0.11316127053638575,0.14303335189763183,918
+loso_pooled_918,as_published,ref_lr,"patient bootstrap, no refit",acc_cut0.5,0.8333333333333334,0.8082788671023965,0.8562091503267973,918
+loso_macro_4_hospitals,as_published,ref_lr,unweighted mean of 4 hospitals,acc_cut0.5,0.8291055894344664,,,918
+loso_macro_4_hospitals,as_published,ref_lr,unweighted mean of 4 hospitals,brier,0.12870480454473404,,,918
+loso_pooled_918,chol_dropped,fwc_blend,"patient bootstrap, no refit",auc,0.8704676397157672,0.8479624524367761,0.8928787028220483,918
+loso_pooled_918,chol_dropped,fwc_blend,"patient bootstrap, no refit",brier,0.14153166467414907,0.12855559656316784,0.15623757286176185,918
+loso_pooled_918,chol_dropped,fwc_blend,"patient bootstrap, no refit",acc_cut0.5,0.818082788671024,0.7930010893246188,0.8431372549019608,918
+loso_macro_4_hospitals,chol_dropped,fwc_blend,unweighted mean of 4 hospitals,acc_cut0.5,0.8146785205320017,,,918
+loso_macro_4_hospitals,chol_dropped,fwc_blend,unweighted mean of 4 hospitals,brier,0.13967185784268257,,,918
+loso_pooled_918,chol_dropped,ref_lr,"patient bootstrap, no refit",auc,0.8919099289418091,0.869815956795864,0.9115396254433155,918
+loso_pooled_918,chol_dropped,ref_lr,"patient bootstrap, no refit",brier,0.1284300592286613,0.1128746321350608,0.1444596593903445,918
+loso_pooled_918,chol_dropped,ref_lr,"patient bootstrap, no refit",acc_cut0.5,0.8311546840958606,0.8071623093681918,0.8540305010893247,918
+loso_macro_4_hospitals,chol_dropped,ref_lr,unweighted mean of 4 hospitals,acc_cut0.5,0.8281753437109962,,,918
+loso_macro_4_hospitals,chol_dropped,ref_lr,unweighted mean of 4 hospitals,brier,0.12909780718813643,,,918
+loso_pooled_918,missing_indicator,fwc_blend,"patient bootstrap, no refit",auc,0.8647205684655273,0.8404123169077343,0.8882091143502004,918
+loso_pooled_918,missing_indicator,fwc_blend,"patient bootstrap, no refit",brier,0.144966315270933,0.13180737444108853,0.15979410605461797,918
+loso_pooled_918,missing_indicator,fwc_blend,"patient bootstrap, no refit",acc_cut0.5,0.7875816993464052,0.761437908496732,0.8126361655773421,918
+loso_macro_4_hospitals,missing_indicator,fwc_blend,unweighted mean of 4 hospitals,acc_cut0.5,0.7841680673507229,,,918
+loso_macro_4_hospitals,missing_indicator,fwc_blend,unweighted mean of 4 hospitals,brier,0.14266283456134524,,,918
+loso_pooled_918,missing_indicator,ref_lr,"patient bootstrap, no refit",auc,0.8990493566352986,0.8782501351192266,0.919075310766607,918
+loso_pooled_918,missing_indicator,ref_lr,"patient bootstrap, no refit",brier,0.12221786251456974,0.10726046792451717,0.13741843700634773,918
+loso_pooled_918,missing_indicator,ref_lr,"patient bootstrap, no refit",acc_cut0.5,0.8453159041394336,0.8213507625272332,0.8681917211328976,918
+loso_macro_4_hospitals,missing_indicator,ref_lr,unweighted mean of 4 hospitals,acc_cut0.5,0.8487597169835502,,,918
+loso_macro_4_hospitals,missing_indicator,ref_lr,unweighted mean of 4 hospitals,brier,0.11934979764978217,,,918
+loso_pooled_918,repaired,fwc_blend,"patient bootstrap, no refit",auc,0.7737996927213366,0.7416724942299953,0.8031485491862937,918
+loso_pooled_918,repaired,fwc_blend,"patient bootstrap, no refit",brier,0.1922797606513042,0.17832160018092502,0.20527388420967033,918
+loso_pooled_918,repaired,fwc_blend,"patient bootstrap, no refit",acc_cut0.5,0.7004357298474946,0.6699346405228758,0.7287854030501087,918
+loso_macro_4_hospitals,repaired,fwc_blend,unweighted mean of 4 hospitals,acc_cut0.5,0.6870205760847826,,,918
+loso_macro_4_hospitals,repaired,fwc_blend,unweighted mean of 4 hospitals,brier,0.19560841197837442,,,918
+loso_pooled_918,repaired,ref_lr,"patient bootstrap, no refit",auc,0.8330852698290762,0.8058788135292982,0.8578300440172768,918
+loso_pooled_918,repaired,ref_lr,"patient bootstrap, no refit",brier,0.16700345017059748,0.1534905267029031,0.1822392107715728,918
+loso_pooled_918,repaired,ref_lr,"patient bootstrap, no refit",acc_cut0.5,0.7592592592592593,0.7309095860566449,0.7875816993464052,918
+loso_macro_4_hospitals,repaired,ref_lr,unweighted mean of 4 hospitals,acc_cut0.5,0.7489839536504133,,,918
+loso_macro_4_hospitals,repaired,ref_lr,unweighted mean of 4 hospitals,brier,0.17200161552963042,,,918

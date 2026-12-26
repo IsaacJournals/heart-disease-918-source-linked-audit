@@ -1,0 +1,89 @@
+{
+ "csv": "figs/fig5.csv",
+ "sha256": "a42df1cf7c6ef494fddafb1e95a94e68850e67c64071526c550991dabce5137b",
+ "x": "hospital",
+ "y": "value",
+ "group": "measure",
+ "values": [
+  {
+   "x": "Cleveland",
+   "group": "Sensitivity, as published",
+   "value": 0.799
+  },
+  {
+   "x": "Hungarian",
+   "group": "Sensitivity, as published",
+   "value": 0.943
+  },
+  {
+   "x": "Switzerland",
+   "group": "Sensitivity, as published",
+   "value": 0.783
+  },
+  {
+   "x": "VA Long Beach",
+   "group": "Sensitivity, as published",
+   "value": 0.899
+  },
+  {
+   "x": "Cleveland",
+   "group": "Sensitivity, repaired",
+   "value": 0.835
+  },
+  {
+   "x": "Hungarian",
+   "group": "Sensitivity, repaired",
+   "value": 0.887
+  },
+  {
+   "x": "Switzerland",
+   "group": "Sensitivity, repaired",
+   "value": 0.6
+  },
+  {
+   "x": "VA Long Beach",
+   "group": "Sensitivity, repaired",
+   "value": 0.811
+  },
+  {
+   "x": "Cleveland",
+   "group": "Specificity, as published",
+   "value": 0.671
+  },
+  {
+   "x": "Hungarian",
+   "group": "Specificity, as published",
+   "value": 0.834
+  },
+  {
+   "x": "Switzerland",
+   "group": "Specificity, as published",
+   "value": 0.5
+  },
+  {
+   "x": "VA Long Beach",
+   "group": "Specificity, as published",
+   "value": 0.627
+  },
+  {
+   "x": "Cleveland",
+   "group": "Specificity, repaired",
+   "value": 0.61
+  },
+  {
+   "x": "Hungarian",
+   "group": "Specificity, repaired",
+   "value": 0.636
+  },
+  {
+   "x": "Switzerland",
+   "group": "Specificity, repaired",
+   "value": 0.75
+  },
+  {
+   "x": "VA Long Beach",
+   "group": "Specificity, repaired",
+   "value": 0.373
+  }
+ ]
+}

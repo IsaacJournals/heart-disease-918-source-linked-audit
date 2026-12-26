@@ -1,16 +1,28 @@
 {
-  "title": "Code and result tables for a source linked audit of a published heart disease prediction result on the 918 row Kaggle benchmark",
+  "title": "Code and result tables for decomposing a reported heart disease prediction accuracy on the 918 row Kaggle benchmark",
   "upload_type": "software",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "license": "MIT",
   "creators": [
+    {
+      "name": "Vijay Anand, M.",
+      "affiliation": "Saveetha Engineering College, Chennai, India"
+    },
     {
       "name": "Isaac, R. Augustian",
       "affiliation": "Saveetha Engineering College, Chennai, India",
       "orcid": "0009-0004-6479-6885"
+    },
+    {
+      "name": "Pandiyan, G.",
+      "affiliation": "Saveetha Engineering College, Chennai, India"
+    },
+    {
+      "name": "Gunasekar, S.",
+      "affiliation": "Rajalakshmi Engineering College, Chennai, India"
     }
   ],
-  "description": "Scripts as executed, result tables, audit reports and a replication notebook for the manuscript \"A Source Linked Audit of a Published Heart Disease Prediction Result on the 918 Row Kaggle Benchmark Across Four Hospitals\". No data file is included; the scripts download the public Kaggle and UCI files.",
+  "description": "Scripts as executed, result tables, audit reports and a replication notebook for the manuscript \"Decomposing a Reported Heart Disease Prediction Accuracy into Leakage Hospital Transport and Data Repair on the 918 Row Kaggle Benchmark\". No data file is included; the scripts download the public Kaggle and UCI files.",
   "keywords": [
     "heart disease",
     "data leakage",

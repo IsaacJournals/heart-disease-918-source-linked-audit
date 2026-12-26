@@ -2,19 +2,20 @@
 
 Code and result tables for the manuscript
 
-> R. Augustian Isaac. A Source Linked Audit of a Published Heart Disease Prediction Result on the 918 Row Kaggle Benchmark Across Four Hospitals.
+> M. Vijay Anand, R. Augustian Isaac, G. Pandiyan, S. Gunasekar. Decomposing a Reported Heart Disease Prediction Accuracy into Leakage Hospital Transport and Data Repair on the 918 Row Kaggle Benchmark.
 
-Author: R. Augustian Isaac, Department of Artificial Intelligence and Machine Learning, Saveetha Engineering College, Chennai, India (ORCID 0009-0004-6479-6885).
+Authors: M. Vijay Anand, R. Augustian Isaac (ORCID 0009-0004-6479-6885) and G. Pandiyan, Saveetha Engineering College, Chennai, India; S. Gunasekar, Rajalakshmi Engineering College, Chennai, India. Corresponding author: R. Augustian Isaac. An earlier title of the manuscript was "A Source Linked Audit of a Published Heart Disease Prediction Result on the 918 Row Kaggle Benchmark Across Four Hospitals".
 
 ## What is here
 
 | Folder | Content |
 |---|---|
-| `code/` | The six scripts as executed (see the note on cleaning below) |
+| `code/` | The scripts as executed (see the note on cleaning below) |
 | `results/full_run/` | Tables, figures, configuration and audit report of the full analysis run of 14 November 2026 |
 | `results/remedial_fills/`, `remedial_labdet/`, `remedial_samerows/`, `remedial_splitcal/` | Tables and audit reports of the analyses added after the results were seen (exploratory) |
 | `docs/` | Run log (`P13_STATUS.md`) and the two change logs that record every analysis added after the results were seen |
 | `notebooks/P13_replication.ipynb` | Colab notebook that reruns everything in the order it was executed |
+| `results/recalc_26dec/` | Ladder under one cut rule and threshold-free metrics, per-hospital sensitivity, specificity and net benefit, and the two figures drawn from them (exploratory, 26 December 2026) |
 | `SHA256SUMS.txt` | Checksum of every file in this release |
 
 | Script | What it does | Run time as executed (CPU) |
@@ -25,6 +26,7 @@ Author: R. Augustian Isaac, Department of Artificial Intelligence and Machine Le
 | `P13_labdet_other_fills_v1.0.py` | Arms `labdet_only` and `other_only` (20 November 2026) | about 18 min |
 | `P13_same_rows_recipes_v1.0.py` | Recipes rerun on identical test rows (20 November 2026) | about 18 min |
 | `P13_split_sample_calibration_v1.0.py` | Cross-fitted and split-sample calibration shares (20 November 2026) | about 1 min |
+| `P13_recalc_saved_predictions_v1.0.py` | Recomputes the ladder (AUC, Brier score, accuracy at a cut of 0.5) and the per-hospital classification measures from the saved predictions of the full run; no model is fitted (26 December 2026). Run outside Colab; needs the three prediction files of the full run in `./in` | about 1 min |
 
 Run times are read from the run log and from file times; they are approximate.
 

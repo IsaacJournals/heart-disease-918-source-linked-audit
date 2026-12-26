@@ -1,0 +1,17 @@
+hospital,measure,value
+Cleveland,"Sensitivity, as published",0.799
+Cleveland,"Specificity, as published",0.671
+Cleveland,"Sensitivity, repaired",0.835
+Cleveland,"Specificity, repaired",0.61
+Hungarian,"Sensitivity, as published",0.943
+Hungarian,"Specificity, as published",0.834
+Hungarian,"Sensitivity, repaired",0.887
+Hungarian,"Specificity, repaired",0.636
+Switzerland,"Sensitivity, as published",0.783
+Switzerland,"Specificity, as published",0.5
+Switzerland,"Sensitivity, repaired",0.6
+Switzerland,"Specificity, repaired",0.75
+VA Long Beach,"Sensitivity, as published",0.899
+VA Long Beach,"Specificity, as published",0.627
+VA Long Beach,"Sensitivity, repaired",0.811
+VA Long Beach,"Specificity, repaired",0.373
