@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code or these tables, please cite the article and this repository."
 title: "Code and result tables for decomposing a reported heart disease prediction accuracy on the 918 row Kaggle benchmark"
 type: software
-version: 1.1.0
+version: 1.1.1
 date-released: 2026-12-26
 license: MIT
 repository-code: "https://github.com/IsaacJournals/heart-disease-918-source-linked-audit"
@@ -14,9 +14,9 @@ authors:
     given-names: R. Augustian
     affiliation: "Saveetha Engineering College, Chennai, India"
     orcid: "https://orcid.org/0009-0004-6479-6885"
-  - family-names: Pandiyan
-    given-names: G.
-    affiliation: "Saveetha Engineering College, Chennai, India"
+  - family-names: Jaffar Sadiq Ali
+    given-names: A.
+    affiliation: "Sri Muthukumaran Institute of Technology, Chennai, India"
   - family-names: Gunasekar
     given-names: S.
     affiliation: "Rajalakshmi Engineering College, Chennai, India"
