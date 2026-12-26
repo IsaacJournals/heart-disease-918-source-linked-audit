@@ -85,9 +85,12 @@ chk = dict(check="30 seeds of protocol 'safe' refitted vs saved protocol_inflati
 if SAVED.exists():
     sv = pd.read_csv(SAVED); sv = sv[sv.protocol == "safe"].set_index("seed"); wt = WT.set_index("seed")
     common = [s for s in wt.index if s in sv.index]
-    dm = max(float((wt.loc[common, a] - sv.loc[common, b]).abs().max()) for a, b in (("test_acc_at_cut", "acc"), ("auc", "auc"), ("brier", "brier"), ("logloss", "logloss")))
-    same_n = bool((wt.loc[common, "n_test"] == sv.loc[common, "n_test"]).all() and (wt.loc[common, "n_train"] == sv.loc[common, "n_train"]).all())
-    chk.update(status="PASS" if (dm < TOL and same_n and len(common) == len(wt)) else "FAIL", max_abs_diff=dm, seeds_compared=len(common), same_n=same_n)
+    pairs = (("test_acc_at_cut", "acc"), ("auc", "auc"), ("brier", "brier"), ("logloss", "logloss"))
+    finite = bool(len(common) > 0 and all(np.isfinite(wt.loc[common, a].values).all() and np.isfinite(sv.loc[common, b].values).all() for a, b in pairs))   # a missing value on either side fails the check
+    dm = max(float((wt.loc[common, a] - sv.loc[common, b]).abs().max(skipna=False)) for a, b in pairs) if len(common) else np.nan
+    same_n = bool(len(common) > 0 and (wt.loc[common, "n_test"] == sv.loc[common, "n_test"]).all() and (wt.loc[common, "n_train"] == sv.loc[common, "n_train"]).all())
+    same_seeds = bool(len(common) == len(wt) == len(sv))                    # every refitted seed is in the saved table and the saved table has no other seed
+    chk.update(status="PASS" if (finite and dm < TOL and same_n and same_seeds) else "FAIL", max_abs_diff=dm, seeds_compared=len(common), same_n=same_n, all_values_finite=finite, same_seed_set=same_seeds)
 say(f"self-check: {chk}")
 pd.DataFrame([chk]).to_csv(OUTD / "addon2_checks.csv", index=False)
 if chk["status"] != "PASS" and not LOCAL:
